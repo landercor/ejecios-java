@@ -38,6 +38,7 @@ public class SystemPetApp {
         for (PetOwnerInfo m : mascotas) {
             System.out.println(m.validarDatos());
         }
+
         ReportPet.generar(mascotas, "reporte_mascotas");
     }
 }
